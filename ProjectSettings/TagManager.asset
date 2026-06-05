@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ball
+  - Cell
+  - SmallWall
+  - DragWall
+  - SlideWall
+  - Wall
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ball
+  - Wall
+  - DragWall
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Backgound
+    uniqueID: 1225038889
+    locked: 0
+  - name: Cell
+    uniqueID: 2412655035
+    locked: 0
+  - name: Ngang
+    uniqueID: 3374365737
+    locked: 0
+  - name: endpoint
+    uniqueID: 3163647733
+    locked: 0
+  - name: Wall
+    uniqueID: 1781764383
+    locked: 0
